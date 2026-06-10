@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Runtime data
+backend/logs/
+backend/sessions/
+backend/baseline_sessions/
+
+# OS
+.DS_Store
